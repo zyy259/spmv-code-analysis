@@ -214,3 +214,4 @@ int main(int argc, char **argv) {
     free(x); free(y); free(y2); free(y_ref); free_csr(A);
     return 0;
 }
+"// test for codefactor trigger" 
